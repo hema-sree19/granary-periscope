@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Granary Periscope</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <header>
+            <div>
+                <h1>🌾 GRANARY PERISCOPE</h1>
+                <p>Rotate • Reflect • Survive</p>
+            </div>
+            <div class="level-tag" id="levelTag">LEVEL 1</div>
+        </header>
+
+        <section class="stats">
+            <div class="stat">
+                <span>SCORE</span>
+                <strong id="score">0</strong>
+            </div>
+            <div class="stat">
+                <span>GRAIN</span>
+                <strong id="grain">0 / 5</strong>
+            </div>
+            <div class="stat">
+                <span>CHUTE A</span>
+                <strong id="chuteA">0</strong>
+            </div>
+            <div class="stat">
+                <span>CHUTE B</span>
+                <strong id="chuteB">0</strong>
+            </div>
+        </section>
+
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas" width="900" height="520"></canvas>
+
+            <div class="overlay" id="overlay">
+                <div class="overlay-card">
+                    <h2 id="overlayTitle">GRANARY PERISCOPE</h2>
+                    <p id="overlayText">
+                        Navigate the grain elevator.
+                        Align the prism and collect five grain tokens!
+                    </p>
+                    <button id="startBtn">START GAME</button>
+                </div>
+            </div>
+        </div>
+
+        <section class="controls">
+            <h3>🎮 CONTROLS</h3>
+            <p>← → : Move Player</p>
+            <p>A / D : Rotate Prism</p>
+            <p>1 / 2 : Select Output Chute</p>
+            <p>SPACE : Activate Periscope</p>
+            <p>R : Restart Game</p>
+        </section>
+
+        <footer>
+            <p>GRANARY PERISCOPE | G1361 | Arcade Adventure</p>
+        </footer>
+
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
